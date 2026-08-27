@@ -2,4 +2,4 @@
 Showcasing the disconnection between the gas market and reality (circa May 2026).
 
 # EDIT: 
-The disconnection remains through later of the year (Aug 27, 2026) as gas prices finally climbing with again with concerns for the Federal Reserves. Gas prices reflect that accordingly.
+Aug 27, 2026: The disconnection remains as gas prices finally climbing again with concerns for the Federal Reserve's supply. Gas prices reflect that accordingly, even at Freedom Fuel stations, established by the President, Donald J Trump.
